@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="beIN SPORTS" tvg-name="beIN SPORTS 1" tvg-logo="http://penatv196.xyz:80/images/p9CR1e53HEQ9stpLjWq8sn_uwCOydvACkMbjfc90zgk.png" group-title="Spor",beIN SPORTS 1
+http://penatv196.xyz:80/play/IwDQuEA2lBGn87j4alHmh5ehauH11eKH51FXd97UP8BQHdXhoUL9nydxQOG7MYZZ/m3u8
+
